@@ -1,0 +1,201 @@
+﻿<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs"
+     xmlns:ui="http://wixtoolset.org/schemas/v4/wxs/ui">
+  <Package Name="Control de Inventarios"
+           Manufacturer="Tu Empresa"
+           Version="1.0.0.0"
+           UpgradeCode="ABCDEF01-2345-6789-ABCD-EF0123456789"
+           Language="3082">
+
+    <MajorUpgrade DowngradeErrorMessage="Ya esta instalada una version mas nueva." />
+    <MediaTemplate EmbedCab="yes" />
+    <ui:WixUI Id="WixUI_InstallDir" />
+    <Property Id="WIXUI_INSTALLDIR" Value="INSTALLDIR" />
+
+    <StandardDirectory Id="ProgramFiles6432Folder">
+      <Directory Id="INSTALLDIR" Name="Control de Inventarios">
+        <Component Id="Comp_0001" Guid="{ECB1B66B-87A0-4588-BE4C-A8E89B4376E3}">
+          <File Id="File_0001" Source="..\InventarioControl\bin\publish\e_sqlite3.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0002" Guid="{D3E4BDA2-0305-4DB1-9C29-F996EAC90741}">
+          <File Id="File_0002" Source="..\InventarioControl\bin\publish\Humanizer.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0003" Guid="{2F959DAD-9A03-4FF4-A21E-CAA92F0D634D}">
+          <File Id="File_0003" Source="..\InventarioControl\bin\publish\InventarioControl.deps.json" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0004" Guid="{FCDEB352-3808-45CC-9C71-78A5AF1AA586}">
+          <File Id="File_0004" Source="..\InventarioControl\bin\publish\InventarioControl.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0005" Guid="{A4C69A07-A2E2-49B6-934D-891D4F1AB932}">
+          <File Id="File_0005" Source="..\InventarioControl\bin\publish\InventarioControl.exe" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0006" Guid="{6C9E4A60-31FD-410F-997A-46656307EAE2}">
+          <File Id="File_0006" Source="..\InventarioControl\bin\publish\InventarioControl.pdb" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0007" Guid="{4434C17C-151E-49AA-95A4-9CF085DE95D2}">
+          <File Id="File_0007" Source="..\InventarioControl\bin\publish\InventarioControl.runtimeconfig.json" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0008" Guid="{7DAC79FF-5751-47AC-9E83-C1DDCD671278}">
+          <File Id="File_0008" Source="..\InventarioControl\bin\publish\Microsoft.Bcl.AsyncInterfaces.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0009" Guid="{9FD25F53-73A9-4475-A031-B08BBF99D677}">
+          <File Id="File_0009" Source="..\InventarioControl\bin\publish\Microsoft.CodeAnalysis.CSharp.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0010" Guid="{DE110393-CEAA-4CB8-9A71-447810A09855}">
+          <File Id="File_0010" Source="..\InventarioControl\bin\publish\Microsoft.CodeAnalysis.CSharp.Workspaces.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0011" Guid="{19C069F3-F94E-4204-AD52-301D1822A772}">
+          <File Id="File_0011" Source="..\InventarioControl\bin\publish\Microsoft.CodeAnalysis.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0012" Guid="{32C9173E-37FD-4342-91D5-335625851901}">
+          <File Id="File_0012" Source="..\InventarioControl\bin\publish\Microsoft.CodeAnalysis.Workspaces.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0013" Guid="{8DDFBFE7-0EFA-4C4D-92A4-57B396C24AE4}">
+          <File Id="File_0013" Source="..\InventarioControl\bin\publish\Microsoft.Data.Sqlite.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0014" Guid="{587BC7FF-2A00-4BEC-A7BB-1466C6B97B46}">
+          <File Id="File_0014" Source="..\InventarioControl\bin\publish\Microsoft.EntityFrameworkCore.Abstractions.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0015" Guid="{2F011858-D114-478A-A22E-906115A7A5BA}">
+          <File Id="File_0015" Source="..\InventarioControl\bin\publish\Microsoft.EntityFrameworkCore.Design.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0016" Guid="{40D0F968-8FF9-4163-88BB-97BB6DE08A25}">
+          <File Id="File_0016" Source="..\InventarioControl\bin\publish\Microsoft.EntityFrameworkCore.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0017" Guid="{5D71591A-404C-4A8D-B0FC-0208B2E7E334}">
+          <File Id="File_0017" Source="..\InventarioControl\bin\publish\Microsoft.EntityFrameworkCore.Relational.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0018" Guid="{A262CEAB-CA30-46F4-9365-AD9F7751B38D}">
+          <File Id="File_0018" Source="..\InventarioControl\bin\publish\Microsoft.EntityFrameworkCore.Sqlite.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0019" Guid="{22FC97D1-FED4-4E4B-9E97-FBF42307C03B}">
+          <File Id="File_0019" Source="..\InventarioControl\bin\publish\Microsoft.Extensions.Caching.Abstractions.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0020" Guid="{F97D3DD4-AD87-4BD1-9338-F01577676002}">
+          <File Id="File_0020" Source="..\InventarioControl\bin\publish\Microsoft.Extensions.Caching.Memory.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0021" Guid="{6E904416-CDDF-4EB4-B84F-C16016F37FFA}">
+          <File Id="File_0021" Source="..\InventarioControl\bin\publish\Microsoft.Extensions.Configuration.Abstractions.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0022" Guid="{4F18F636-B571-4304-BE95-A18895D71992}">
+          <File Id="File_0022" Source="..\InventarioControl\bin\publish\Microsoft.Extensions.DependencyInjection.Abstractions.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0023" Guid="{354DA82A-59BA-41F2-BD81-5087DBAD680F}">
+          <File Id="File_0023" Source="..\InventarioControl\bin\publish\Microsoft.Extensions.DependencyInjection.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0024" Guid="{470572AA-47D2-45EF-AF10-5B1CED2F1282}">
+          <File Id="File_0024" Source="..\InventarioControl\bin\publish\Microsoft.Extensions.DependencyModel.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0025" Guid="{A4CA5DAC-73B3-46FD-B67F-34F39345B3BE}">
+          <File Id="File_0025" Source="..\InventarioControl\bin\publish\Microsoft.Extensions.Logging.Abstractions.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0026" Guid="{BCC4EB66-DE90-4F83-AB58-C37866BB4250}">
+          <File Id="File_0026" Source="..\InventarioControl\bin\publish\Microsoft.Extensions.Logging.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0027" Guid="{B1C9DD08-3259-4E39-881E-2F0C6D3F663F}">
+          <File Id="File_0027" Source="..\InventarioControl\bin\publish\Microsoft.Extensions.Options.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0028" Guid="{33D96314-093F-4BFF-994A-2392EA89ADA9}">
+          <File Id="File_0028" Source="..\InventarioControl\bin\publish\Microsoft.Extensions.Primitives.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0029" Guid="{6ACCCD63-7859-4DE5-B6BD-EBDC6DD912EB}">
+          <File Id="File_0029" Source="..\InventarioControl\bin\publish\Mono.TextTemplating.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0030" Guid="{6484B4F3-3037-4F42-A642-3C9EAE924375}">
+          <File Id="File_0030" Source="..\InventarioControl\bin\publish\SQLitePCLRaw.batteries_v2.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0031" Guid="{1772F499-E93B-4275-A614-4E955D2617AE}">
+          <File Id="File_0031" Source="..\InventarioControl\bin\publish\SQLitePCLRaw.core.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0032" Guid="{9978EC8A-79C5-406A-B2BB-93E012308D92}">
+          <File Id="File_0032" Source="..\InventarioControl\bin\publish\SQLitePCLRaw.provider.e_sqlite3.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0033" Guid="{2624629E-28EB-48B5-B7AE-C0715032F393}">
+          <File Id="File_0033" Source="..\InventarioControl\bin\publish\System.Composition.AttributedModel.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0034" Guid="{27A7C485-C007-4DA2-95D3-7305B1375F58}">
+          <File Id="File_0034" Source="..\InventarioControl\bin\publish\System.Composition.Convention.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0035" Guid="{0FE8C593-C160-45D9-8515-5E38F59CCF7B}">
+          <File Id="File_0035" Source="..\InventarioControl\bin\publish\System.Composition.Hosting.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0036" Guid="{92F0FCFF-6972-427B-B61C-6F0F1ECA67B8}">
+          <File Id="File_0036" Source="..\InventarioControl\bin\publish\System.Composition.Runtime.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0037" Guid="{FB1CD34A-7934-4A0D-9FDD-2682A06EC2BC}">
+          <File Id="File_0037" Source="..\InventarioControl\bin\publish\System.Composition.TypedParts.dll" KeyPath="yes" />
+        </Component>
+        <Component Id="Comp_0038" Guid="{40F7740A-963E-4C55-91AF-41478D6F06A0}">
+          <File Id="File_0038" Source="..\InventarioControl\bin\publish\System.IO.Pipelines.dll" KeyPath="yes" />
+        </Component>
+
+        <Component Id="Comp_Shortcuts" Guid="{FD9FBAF8-3B0C-41A9-9152-8BDD9B7E7426}">
+          <Shortcut Id="DesktopShortcut"
+                    Directory="DesktopFolder"
+                    Name="Control de Inventarios"
+                    Target="[INSTALLDIR]InventarioControl.exe"
+                    WorkingDirectory="INSTALLDIR"
+                    Description="Sistema de Control de Inventarios" />
+          <Shortcut Id="StartMenuShortcut"
+                    Directory="ProgramMenuFolder"
+                    Name="Control de Inventarios"
+                    Target="[INSTALLDIR]InventarioControl.exe"
+                    WorkingDirectory="INSTALLDIR"
+                    Description="Sistema de Control de Inventarios" />
+          <RegistryValue Root="HKCU"
+                         Key="Software\InventarioControl"
+                         Name="installed"
+                         Type="integer"
+                         Value="1"
+                         KeyPath="yes" />
+        </Component>
+      </Directory>
+    </StandardDirectory>
+
+    <StandardDirectory Id="DesktopFolder" />
+    <StandardDirectory Id="ProgramMenuFolder" />
+
+    <Feature Id="ProductFeature" Title="Control de Inventarios" Level="1">
+      <ComponentRef Id="Comp_0001" />
+      <ComponentRef Id="Comp_0002" />
+      <ComponentRef Id="Comp_0003" />
+      <ComponentRef Id="Comp_0004" />
+      <ComponentRef Id="Comp_0005" />
+      <ComponentRef Id="Comp_0006" />
+      <ComponentRef Id="Comp_0007" />
+      <ComponentRef Id="Comp_0008" />
+      <ComponentRef Id="Comp_0009" />
+      <ComponentRef Id="Comp_0010" />
+      <ComponentRef Id="Comp_0011" />
+      <ComponentRef Id="Comp_0012" />
+      <ComponentRef Id="Comp_0013" />
+      <ComponentRef Id="Comp_0014" />
+      <ComponentRef Id="Comp_0015" />
+      <ComponentRef Id="Comp_0016" />
+      <ComponentRef Id="Comp_0017" />
+      <ComponentRef Id="Comp_0018" />
+      <ComponentRef Id="Comp_0019" />
+      <ComponentRef Id="Comp_0020" />
+      <ComponentRef Id="Comp_0021" />
+      <ComponentRef Id="Comp_0022" />
+      <ComponentRef Id="Comp_0023" />
+      <ComponentRef Id="Comp_0024" />
+      <ComponentRef Id="Comp_0025" />
+      <ComponentRef Id="Comp_0026" />
+      <ComponentRef Id="Comp_0027" />
+      <ComponentRef Id="Comp_0028" />
+      <ComponentRef Id="Comp_0029" />
+      <ComponentRef Id="Comp_0030" />
+      <ComponentRef Id="Comp_0031" />
+      <ComponentRef Id="Comp_0032" />
+      <ComponentRef Id="Comp_0033" />
+      <ComponentRef Id="Comp_0034" />
+      <ComponentRef Id="Comp_0035" />
+      <ComponentRef Id="Comp_0036" />
+      <ComponentRef Id="Comp_0037" />
+      <ComponentRef Id="Comp_0038" />
+      <ComponentRef Id="Comp_Shortcuts" />
+
+    </Feature>
+
+  </Package>
+</Wix>

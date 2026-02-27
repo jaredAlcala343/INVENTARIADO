@@ -1,0 +1,6 @@
+C:\Users\jalca\Downloads\InventarioFinal\InventarioControl.Installer\bin\Release\InventarioControl_Setup.msi
+C:\Users\jalca\Downloads\InventarioFinal\InventarioControl.Installer\bin\Release\InventarioControl_Setup.wixpdb
+C:\Users\jalca\Downloads\InventarioFinal\InventarioControl.Installer\obj\Release\InventarioControl.Installer.wixproj.CoreCompileInputs.cache
+C:\Users\jalca\Downloads\InventarioFinal\InventarioControl.Installer\obj\Release\InventarioControl_Setup.msi
+C:\Users\jalca\Downloads\InventarioFinal\InventarioControl.Installer\obj\Release\InventarioControl_Setup.wixpdb
+C:\Users\jalca\Downloads\InventarioFinal\InventarioControl.Installer\obj\Release\InventarioControl.Installer.wixproj.BindTracking-neutral.txt
